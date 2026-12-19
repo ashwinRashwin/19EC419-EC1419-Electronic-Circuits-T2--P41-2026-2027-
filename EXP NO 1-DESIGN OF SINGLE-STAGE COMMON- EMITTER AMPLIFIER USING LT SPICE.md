@@ -13,8 +13,18 @@
 
 ## circuit diagram
 
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/d975412f-3501-4cdc-87d7-728ac4eae510" />
+
 ## graph
+
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/b53c4a77-f83b-41a0-b2df-9a4aac9504da" />
 
 ## calculation
 
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/6995fd66-a5e6-4b87-8981-bf0c010d398a" />
+
 ## result
+The Common Emitter Amplifier was constructed and the following results were observed.
+1. Gain of the amplifier: 68db
+2. Bandwidth of the amplifier: 50hz
+3. Gain–Bandwidth product: 1.256x10^11 hz
